@@ -17,7 +17,7 @@ hw
 * bootloader also inits some pins that I don't know about yet. Figure it out (Kratz9?)
 * power saving
 * display
- - <s>still getting that weird draw artifact like it's not powered on properly. Maybe its the backlight becuase of the tint. hmm. test that, try turning the backlight off<s> Well its backlight burn. Stock firmware does it too.
+ - <s>still getting that weird draw artifact like it's not powered on properly. Maybe its the backlight becuase of the tint. hmm. test that, try turning the backlight off</s> Well its backlight burn. Stock firmware does it too.
  - i'm sure we can draw faster. push the FPGA
  - <s>weird pixel offset. Should I draw more columns? qemu has the border columns stuff. to investigate</s> Bug
  - <s>change dma for display to send one column at a time to save ram</s>
